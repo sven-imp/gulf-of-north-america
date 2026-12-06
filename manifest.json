@@ -1,15 +1,21 @@
 {
-  "name": "gulf of norht america :3",
-  "description": "this shit doesn't work",
-  "version": "0.0.1",
+  "name": "Gulf of North America",
+  "description": "Use the Gulf of North America name consistently while browsing Google Maps.",
+  "version": "1.0.0",
   "manifest_version": 3,
   "icons": {
     "128": "icon.png"
   },
-  "content_scripts": [{
-    "world": "MAIN",
-    "js": ["gulf.js"],
-    "matches": ["https://www.google.com/maps/*"],
-    "run_at": "document_idle"
-  }]
+  "action": {
+    "default_title": "Gulf of North America",
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "world": "MAIN",
+      "js": ["gulf.js"],
+      "matches": ["https://www.google.com/maps/*"],
+      "run_at": "document_idle"
+    }
+  ]
 }
