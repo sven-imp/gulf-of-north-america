@@ -1,0 +1,27 @@
+body {
+	margin: 0;
+	width: 280px;
+	font: 14px system-ui, sans-serif;
+	color: #10243e;
+	background: #f7fbff;
+}
+
+main {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	padding: 16px;
+}
+
+img {
+	border-radius: 12px;
+}
+
+strong {
+	font-size: 15px;
+}
+
+p {
+	margin: 4px 0 0;
+	color: #55708e;
+}
